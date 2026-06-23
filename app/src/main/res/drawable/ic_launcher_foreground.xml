@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Beautiful bold white shield base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22C72,20 80,31 80,31C80,31 82,53 54,77C26,53 28,31 28,31C28,31 36,20 54,22Z" />
+    <!-- Dynamic inner brand-colored safety star -->
+    <path
+        android:fillColor="#1E40AF"
+        android:pathData="M54,32L57.5,39.1L65.3,40.2L59.7,45.7L61,53.5L54,49.8L47,53.5L48.3,45.7L42.7,40.2L50.5,39.1Z" />
+</vector>

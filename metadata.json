@@ -1,0 +1,6 @@
+{
+  "name": "DisasterGuard AI",
+  "description": "AI-powered citizen engagement, verification, priority routing, and predictive alert platform for smart cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
